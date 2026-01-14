@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://x8cqnuqtkrwr"]
+
+[ext_resource type="Texture2D" uid="uid://bfmx13uk8byr8" path="res://icon.svg" id="1_eo68o"]
+
+[node name="UILife" type="TextureRect"]
+texture_filter = 1
+offset_right = 128.0
+offset_bottom = 128.0
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("1_eo68o")

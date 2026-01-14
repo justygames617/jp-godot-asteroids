@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://0vejeporl1vq"]
+
+[ext_resource type="Script" uid="uid://goxr63diq7ss" path="res://asteroid.gd" id="1_p0ukn"]
+[ext_resource type="Texture2D" uid="uid://f31gdm4do4ue" path="res://asteroid.png" id="1_u87q6"]
+[ext_resource type="Shape2D" uid="uid://qgon527lw5ud" path="res://asteroid_big.tres" id="3_gm5ib"]
+
+[node name="Asteroid" type="Area2D"]
+collision_layer = 4
+collision_mask = 11
+script = ExtResource("1_p0ukn")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(8, 8)
+texture = ExtResource("1_u87q6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = ExtResource("3_gm5ib")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

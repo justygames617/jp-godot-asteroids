@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpkoa3wsdotmg"]
+
+[ext_resource type="Script" uid="uid://cjrrs8r6qu2ws" path="res://game_over_screen.gd" id="1_gt22q"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_p1glp"]
+font_size = 64
+
+[node name="GameOverScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gt22q")
+
+[node name="GameOver" type="Label" parent="."]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 303.0
+offset_right = 837.0
+offset_bottom = 391.0
+text = "GAME OVER"
+label_settings = SubResource("LabelSettings_p1glp")
+
+[node name="RestartButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 545.0
+offset_top = 417.0
+offset_right = 761.0
+offset_bottom = 480.0
+theme_override_font_sizes/font_size = 40
+text = "TRY AGAIN"
+
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]
